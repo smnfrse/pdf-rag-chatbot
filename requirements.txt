@@ -1,0 +1,7 @@
+llama-index-core
+llama-index-llms-groq
+llama-index-embeddings-huggingface
+python-dotenv
+pymupdf4llm
+pymupdf_layout
+gradio>=6.0

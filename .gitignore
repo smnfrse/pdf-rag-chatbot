@@ -1,0 +1,39 @@
+# Environment and secrets
+.env
+
+# Data directory
+data/
+
+# Tutorial notebooks (reference only)
+WBS notebooks/
+
+# Utility scripts
+prepare_folders.py
+
+# Gradio cache
+.gradio/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archived implementations
+archive/
+
+# Vector storage (no longer used)
+storage/
